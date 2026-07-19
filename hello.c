@@ -2,6 +2,6 @@
 int main(){
     printf("hello world\n");
     printf("muximuxi\n");
-    printf("muximuxi111\n");
+    printf("ƒ„∫√ ¿ΩÁ\n");
     return 0;
 }
